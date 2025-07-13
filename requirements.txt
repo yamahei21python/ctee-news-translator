@@ -1,0 +1,7 @@
+selenium
+webdriver-manager
+azure-ai-translation-text
+beautifulsoup4
+pytz
+requests
+lxml
