@@ -95,6 +95,7 @@ def run_selenium_scraper_and_translator(translator):
     """Seleniumを使ってニュースをスクレイピングし、翻訳するメイン関数"""
     print("🖥️ Selenium用の仮想ブラウザ（Chrome）を準備しています...")
     chrome_options = Options()
+    chrome_options.binary_location = "/usr/bin/chromium-browser"
     if PROXY_HOST and PROXY_PORT:
         proxy = f"{PROXY_HOST}:{PROXY_PORT}"
         chrome_options.add_argument(f'--proxy-server=http://{proxy}')
